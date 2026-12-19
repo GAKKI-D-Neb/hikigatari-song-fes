@@ -134,7 +134,7 @@ export default function Home() {
             <div>
               <dt>開催期間</dt>
               <dd>
-                2027年 7月3日(土) 0:00 ～ 7月5日(月) 23:59
+                2027年 7月9日(金) 0:00 ～ 7月11日(日) 23:59
                 {siteSettings.phase === "planning" && (
                   <small>（予定）</small>
                 )}
