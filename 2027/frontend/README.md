@@ -95,7 +95,20 @@ npm run build
 {
   "links": {
     "work_registration_form": "",
-    "twipla": "",
+    "related": [
+      {
+        "label": "投稿祭まとめサイト",
+        "title": "D-Neb GAKKI 投稿祭まとめサイト",
+        "description": "主催者のD-Neb GAKKIが運営する投稿祭まとめサイトです。",
+        "url": "https://gakki-d-neb.github.io/festival-calendar/"
+      },
+      {
+        "label": "TwiPla",
+        "title": "開催告知・参加表明ページ",
+        "description": "開催概要や最新のお知らせはこちらから確認できます。",
+        "url": ""
+      }
+    ],
     "organizer_x": "https://x.com/GAKKI_D_Neb",
     "illustrator_x": ""
   },
@@ -119,7 +132,7 @@ npm run build
 
 - `show_sample_works` / `show_sample_comments`：開催前でも対応するサンプルページの表示を許可します。実装上、**表示を隠してもJSONファイルへの直接アクセスは防げません**。
 - `accept_comments`：Worksの「感想を書く」ボタンとモーダルの表示を制御します。**GAS側の受付可否は別設定**です。
-- `links`：各URLが空文字列なら、対応するリンクは「準備中」と表示する設計です。
+- `links.related`：配列の各項目をトップページの関連リンクカードとして表示します。`label`、`title`、`description`、`url` を設定してください。URLが空文字列ならカードに「準備中」と表示されます。リンク追加時は配列に項目を追加します。
 - `public_url`：OGPなどの絶対URL生成に使用します。
 
 `lib/siteLinks.ts` が設定を読み込み、サーバー側のページへ表示用の値を提供します。`Header.tsx` などのClient Componentから、Node.jsのファイル読み込みを行う `siteLinks.ts` を直接インポートしないでください。必要な値は `layout.tsx` 等からpropsで渡します。

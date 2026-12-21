@@ -16,7 +16,20 @@
   "links": {
     "_comment_work_registration_form": "https://docs.google.com/forms/d/e/1FAIpQLSc8Oz73Gx927pzrZTSf2E0AmcC3uMluKv3w7MTbF-rbAV_Z3w/viewform?usp=dialog",
     "work_registration_form": "",
-    "twipla": "",
+    "related": [
+      {
+        "label": "TwiPla",
+        "title": "開催告知・参加表明ページ",
+        "description": "開催概要や最新のお知らせはこちらから確認できます。",
+        "url": ""
+      },
+      {
+        "label": "投稿祭カレンダー",
+        "title": "D-Neb GAKKI 投稿祭まとめサイト",
+        "description": "主催者のD-Neb GAKKIが作成した音楽系投稿祭まとめサイトです。",
+        "url": "https://gakki-d-neb.github.io/festival-calendar/"
+      }
+    ],
     "organizer_x": "https://x.com/GAKKI_D_Neb",
     "contact_x": "",
     "illustrator_x": ""

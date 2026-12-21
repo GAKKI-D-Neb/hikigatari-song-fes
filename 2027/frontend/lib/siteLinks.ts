@@ -6,7 +6,12 @@ type SitePhase = "planning" | "prelaunch" | "live" | "ended";
 type Settings = {
   links?: {
     work_registration_form?: string;
-    twipla?: string;
+    related?: {
+      label?: string;
+      title?: string;
+      description?: string;
+      url?: string;
+    }[];
     organizer_x?: string;
     contact_x?: string;
     illustrator_x?: string;
@@ -36,8 +41,12 @@ export const siteLinks = {
   workRegistrationForm:
     settings.links?.work_registration_form?.trim() ?? "",
 
-  twipla:
-    settings.links?.twipla?.trim() ?? "",
+  related: (settings.links?.related ?? []).map((link) => ({
+    label: link.label?.trim() ?? "",
+    title: link.title?.trim() ?? "",
+    description: link.description?.trim() ?? "",
+    url: link.url?.trim() ?? "",
+  })),
 
   organizerX:
     settings.links?.organizer_x?.trim() ?? "",

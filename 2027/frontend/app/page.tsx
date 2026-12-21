@@ -244,57 +244,43 @@ export default function Home() {
         </div>
 
         <div className="related-links">
-          {siteLinks.twipla ? (
-            <a
-              className="related-link-card"
-              href={siteLinks.twipla}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <div>
-                <span className="related-link-card__label">
-                  TwiPla
+          {siteLinks.related.map((link) =>
+            link.url ? (
+              <a
+                className="related-link-card"
+                href={link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                key={`${link.label}-${link.title}`}
+              >
+                <div>
+                  <span className="related-link-card__label">
+                    {link.label}
+                  </span>
+                  <strong>{link.title}</strong>
+                  <p>{link.description}</p>
+                </div>
+                <span className="related-link-card__arrow">
+                  ↗
                 </span>
-
-                <strong>
-                  開催告知・参加表明ページ
-                </strong>
-
-                <p>
-                  開催概要や最新のお知らせはこちらから
-                  確認できます。
-                </p>
+              </a>
+            ) : (
+              <div
+                className="related-link-card related-link-card--disabled"
+                key={`${link.label}-${link.title}`}
+              >
+                <div>
+                  <span className="related-link-card__label">
+                    {link.label}
+                  </span>
+                  <strong>{link.title}</strong>
+                  <p>{link.description}</p>
+                  <span className="credit-placeholder">
+                    準備中
+                  </span>
+                </div>
               </div>
-
-              <span className="related-link-card__arrow">
-                ↗
-              </span>
-            </a>
-          ) : (
-            <div
-              className={
-                "related-link-card " +
-                "related-link-card--disabled"
-              }
-            >
-              <div>
-                <span className="related-link-card__label">
-                  TwiPla
-                </span>
-
-                <strong>
-                  開催告知・参加表明ページ
-                </strong>
-
-                <p>
-                  開催概要や最新のお知らせはこちらから確認できます。
-                </p>
-
-                <span className="credit-placeholder">
-                  準備中
-                </span>
-              </div>
-            </div>
+            ),
           )}
         </div>
       </section>
