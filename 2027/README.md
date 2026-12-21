@@ -82,7 +82,20 @@ npm run build
 {
   "links": {
     "work_registration_form": "",
-    "twipla": "",
+    "related": [
+      {
+        "label": "投稿祭まとめサイト",
+        "title": "D-Neb GAKKI 投稿祭まとめサイト",
+        "description": "主催者のD-Neb GAKKIが運営する投稿祭まとめサイトです。",
+        "url": "https://gakki-d-neb.github.io/festival-calendar/"
+      },
+      {
+        "label": "TwiPla",
+        "title": "開催告知・参加表明ページ",
+        "description": "開催概要や最新のお知らせはこちらから確認できます。",
+        "url": ""
+      }
+    ],
     "organizer_x": "https://x.com/GAKKI_D_Neb",
     "illustrator_x": ""
   },
@@ -106,7 +119,7 @@ npm run build
 
 - `show_sample_works` / `show_sample_comments`：`prelaunch` 中に各ページのサンプルを公開するかどうか。トップページの「参加作品を聴く」はフェーズ判定のため、サンプル公開時でも表示しない設計です。
 - `accept_comments`：Works上の投稿ボタン・モーダルの表示を制御。**GAS自体の受付停止ではありません。** 詳細はバックエンドREADMEを参照してください。
-- `links`：URLが空ならフォーム・関連リンク・Xプロフィールを「準備中」と表示。
+- `links`：`related` 配列の各項目がトップページの関連リンクとして表示されます。URLが空の項目は「準備中」と表示します。
 - `public_url`：公開サイトのURL。SNS用OGP画像のURL生成などに利用。
 - `fetch`：ニコニコ動画からの作品取得条件。テスト用タグやシートのまま正式公開しないこと。
 - `deploy`：公開ベースパス、参照シート名、感想投稿用GASの `/exec` URLなど。
